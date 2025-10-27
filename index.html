@@ -1,0 +1,187 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lydia Wallet — Signature Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">Lydia Wallet</div>
+      <div class="actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+        <button class="icon-btn profile-btn" id="profileBtn" aria-label="Profile">👤</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <!-- vertical slide panels -->
+    <div id="profilePanel" class="panel profile-panel" aria-hidden="true">
+      <div class="panel-inner container">
+        <div class="panel-vertical">
+          <h4>Account</h4>
+          <ul>
+            <li>Overview</li>
+            <li>Orders</li>
+            <li>Security Center</li>
+            <li>Identity Verification</li>
+            <li>Referral Rewards</li>
+            <li>Vouchers</li>
+            <li>API Management</li>
+            <li>Sub Account</li>
+            <li>Notifications</li>
+          </ul>
+          <div class="panel-cta"><button class="btn primary">Login</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="menuPanel" class="panel menu-panel" aria-hidden="true">
+      <div class="panel-inner container">
+        <nav class="menu-vertical single-column">
+          <ul>
+            <li class="has-sub">Buy Crypto
+              <ul class="sub">
+                <li>Credit/Debit</li>
+                <li>Third-party Payments</li>
+                <li>P2P Trading</li>
+                <li>Lydia OTC</li>
+              </ul>
+            </li>
+            <li class="has-sub">Trade
+              <ul class="sub">
+                <li>Spot</li><li>Spot Grid</li><li>Auto Invest</li><li>ETF</li><li>Margin</li><li>Pre Market</li>
+              </ul>
+            </li>
+            <li>Markets</li>
+            <li>Derivatives</li>
+            <li>Copy Trading</li>
+            <li>Finance</li>
+            <li>More</li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="main container">
+    <section class="hero glass hero-large">
+      <div class="hero-inner">
+        <h1 class="hero-title">Lydia Wallet — Exchange for builders & traders</h1>
+        <p class="hero-sub">Secure. Fast. Elegant. Trade with confidence.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#rewards">Get Started</a>
+          <a class="btn ghost" href="#pairs">Market Snapshot</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="announcement glass">
+      <div class="ann-text">🎉 Announcement — New Launch Demo • Prize Pool Live</div>
+    </section>
+
+    <section id="rewards" class="rewards glass long">
+      <h2>Reward Prize Pool</h2>
+      <div class="rewards-grid">
+        <div class="card big">
+          <div class="label">Total Pool</div>
+          <div class="value">$1,500,000</div>
+          <div class="desc muted">Active promotions & competitions</div>
+        </div>
+        <div class="card small">
+          <div class="label">Your Rank</div>
+          <div class="value">#98</div>
+          <div class="desc muted">Keep trading to climb</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tasks" class="tasks glass long">
+      <h2>Task Center</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-target="tab-new">New User Tasks</button>
+        <button class="tab" data-target="tab-daily">Daily Tasks</button>
+        <button class="tab" data-target="tab-exclusive">Exclusive Tasks</button>
+      </div>
+
+      <div class="tab-panels">
+        <div id="tab-new" class="panel active">
+          <div class="task-row">
+            <article class="task-card">
+              <h4>Complete KYC</h4>
+              <p>Verify identity to unlock starter rewards.</p>
+              <div class="task-meta"><span>Reward: $12</span><button class="btn small">Claim</button></div>
+            </article>
+            <article class="task-card">
+              <h4>First Trade</h4>
+              <p>Make your first trade to earn points.</p>
+              <div class="task-meta"><span>Reward: $5</span><button class="btn small">Trade</button></div>
+            </article>
+            <article class="task-card">
+              <h4>Connect Wallet</h4>
+              <p>Link external wallet for seamless deposits.</p>
+              <div class="task-meta"><span>Reward: 150 pts</span><button class="btn small">Do</button></div>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-daily" class="panel">
+          <div class="task-row">
+            <article class="task-card"><h4>Daily Login</h4><p>Claim daily check-in points.</p><div class="task-meta"><span>Reward: 10 pts</span><button class="btn small">Claim</button></div></article>
+          </div>
+        </div>
+
+        <div id="tab-exclusive" class="panel">
+          <div class="task-row">
+            <article class="task-card"><h4>VIP Invite</h4><p>Invite 5 friends to unlock VIP pool.</p><div class="task-meta"><span>Reward: VIP</span><button class="btn small">Invite</button></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="invite" class="invite glass long">
+      <h2>Invite Friends</h2>
+      <p class="muted">Share your referral link. Earn commission and rank rewards.</p>
+      <div class="invite-cta"><button class="btn primary">Get Referral Link</button></div>
+    </section>
+
+    <section id="competition" class="competition glass long">
+      <h2>Competition</h2>
+      <div class="comp-grid">
+        <div class="comp-card"><h4>Top Traders Cup</h4><p>Leaderboard demo — top traders win.</p></div>
+        <div class="comp-card"><h4>Weekly Sprint</h4><p>Trade-required challenge — prizes weekly.</p></div>
+      </div>
+    </section>
+
+    <section id="pairs" class="pairs glass long">
+      <h2>Token Pairs (USDT)</h2>
+      <div class="pairs-list">
+        <div class="pair"><span>BTC/USDT</span><strong>$56,120</strong></div>
+        <div class="pair"><span>ETH/USDT</span><strong>$3,450</strong></div>
+        <div class="pair"><span>BNB/USDT</span><strong>$420</strong></div>
+        <div class="pair"><span>SOL/USDT</span><strong>$140</strong></div>
+      </div>
+    </section>
+
+    <section class="links glass long footer-links">
+      <div class="links-grid">
+        <div><h4>Company</h4><ul><li>About</li><li>Careers</li></ul></div>
+        <div><h4>Support</h4><ul><li>Help Center</li><li>Contact</li></ul></div>
+        <div><h4>Services</h4><ul><li>Listing</li><li>OTC</li></ul></div>
+        <div><h4>Socials</h4><ul><li>Twitter</li><li>Telegram</li></ul></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sitefoot">
+    <div class="container">© 2025 Lydia Wallet — Signature Edition</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
